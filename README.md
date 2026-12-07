@@ -29,7 +29,7 @@ I take software from product idea to production: clear interfaces, dependable AP
 
 | Project | What it is |
 | --- | --- |
-| [**MTN MoMo**](https://github.com/glennfaison/mtn-momo) ![Stars](https://img.shields.io/github/stars/glennfaison/mtn-momo?style=flat-square&label=%E2%98%85) | Node.js wrapper for the MTN Mobile Money API. [Docs](https://glennfaison.github.io/mtn-momo) |
+| [**MTN MoMo**](https://github.com/glennfaison/mtn-momo) | Node.js wrapper for the MTN Mobile Money API. [Docs](https://glennfaison.github.io/mtn-momo) |
 | [**LivePage**](https://github.com/glennfaison/livepage) | Visual page builder in TypeScript. [Demo](https://livepagecrafter.vercel.app) |
 | [**GitHub Agent Workflow**](https://github.com/glennfaison/github-agent-workflow) | Agent skills for a fully autonomous GitHub issue-to-merge pipeline. |
 | [**Repo Guardrails**](https://github.com/glennfaison/repo-guardrails) | Checklists and automated guardrails for secure, standardized repositories. |
