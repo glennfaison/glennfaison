@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#141B33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="64" y1="110" x2="570" y2="185" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#73E0D0"/>
+      <stop offset="1" stop-color="#9B8CFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 178 -240 0 1002 126)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5D58B8" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#5D58B8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#B6C5E5" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
+
+  <text x="72" y="76" fill="#AEBAD4" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2">GLENN FAISON  /  SOFTWARE ENGINEER</text>
+  <text x="68" y="157" fill="url(#accent)" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" letter-spacing="-2.5">Building useful software</text>
+  <text x="72" y="202" fill="#D6DDF0" font-family="Arial, Helvetica, sans-serif" font-size="20">Full-stack products, practical AI automation, and developer tools.</text>
+
+  <path d="M849 82 1004 50l111 99-74 112-174-33-18-105Z" stroke="#A8B4D2" stroke-opacity=".25" stroke-width="1.5"/>
+  <path d="m849 82 115 73 155-6M964 155l77 106M964 155l-97 73M1004 50l-40 105" stroke="#A8B4D2" stroke-opacity=".3" stroke-width="1.5"/>
+  <circle cx="849" cy="82" r="7" fill="#73E0D0"/>
+  <circle cx="1004" cy="50" r="6" fill="#9B8CFF"/>
+  <circle cx="1115" cy="149" r="8" fill="#73E0D0"/>
+  <circle cx="1041" cy="261" r="6" fill="#9B8CFF"/>
+  <circle cx="867" cy="228" r="7" fill="#73E0D0"/>
+  <circle cx="964" cy="155" r="13" fill="#141B33" stroke="#D6DDF0" stroke-opacity=".7" stroke-width="2"/>
+
+  <rect x="72" y="239" width="92" height="34" rx="17" fill="#73E0D0" fill-opacity=".12" stroke="#73E0D0" stroke-opacity=".45"/>
+  <text x="118" y="261" fill="#B5F4E9" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" text-anchor="middle">PRODUCTS</text>
+  <rect x="176" y="239" width="72" height="34" rx="17" fill="#9B8CFF" fill-opacity=".12" stroke="#9B8CFF" stroke-opacity=".5"/>
+  <text x="212" y="261" fill="#D6CFFF" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" text-anchor="middle">AI</text>
+  <rect x="260" y="239" width="126" height="34" rx="17" fill="#D6DDF0" fill-opacity=".07" stroke="#D6DDF0" stroke-opacity=".28"/>
+  <text x="323" y="261" fill="#D6DDF0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" text-anchor="middle">OPEN SOURCE</text>
+</svg>
